@@ -1,0 +1,28 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/pi-it-uk-dist/releases/05167d4b5216721d0710f2590de500fdbf0d00bc-52535772853-1",
+  "app": "pi-it-uk",
+  "global": "__sveltekit_6e726y",
+  "start": "_app/immutable/entry/start.O0hhIbnG.js",
+  "appEntry": "_app/immutable/entry/app.CKGE4Osh.js",
+  "styles": [
+    "https://yissok.github.io/pi-it-uk-dist/releases/05167d4b5216721d0710f2590de500fdbf0d00bc-52535772853-1/_app/immutable/assets/0.C7ne07tY.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/pi-it-uk-dist/releases/05167d4b5216721d0710f2590de500fdbf0d00bc-52535772853-1/_app/immutable/entry/start.O0hhIbnG.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/05167d4b5216721d0710f2590de500fdbf0d00bc-52535772853-1/_app/immutable/chunks/D59VLGHZ.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/05167d4b5216721d0710f2590de500fdbf0d00bc-52535772853-1/_app/immutable/chunks/CQ2I61vU.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/05167d4b5216721d0710f2590de500fdbf0d00bc-52535772853-1/_app/immutable/entry/app.CKGE4Osh.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/05167d4b5216721d0710f2590de500fdbf0d00bc-52535772853-1/_app/immutable/chunks/CgHvV6PF.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/05167d4b5216721d0710f2590de500fdbf0d00bc-52535772853-1/_app/immutable/chunks/BG-Pj10c.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/05167d4b5216721d0710f2590de500fdbf0d00bc-52535772853-1/_app/immutable/chunks/D2rAQ8U_.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/05167d4b5216721d0710f2590de500fdbf0d00bc-52535772853-1/_app/immutable/nodes/0.DXStxC2o.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/05167d4b5216721d0710f2590de500fdbf0d00bc-52535772853-1/_app/immutable/chunks/CPK-IdP_.js"
+  ],
+  "social": {
+    "title": "Pi VPN",
+    "description": "Choose a home connection in Italy or the United Kingdom."
+  },
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover"
+}
