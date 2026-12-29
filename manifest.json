@@ -1,31 +1,28 @@
 {
   "version": 4,
-  "assets": "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1",
+  "assets": "https://yissok.github.io/pi-it-uk-dist/releases/28e7a798d2bf17cfdf6762faf0c902e1989e2138-52534789407-1",
   "app": "pi-it-uk",
-  "global": "__sveltekit_14opajh",
-  "start": "_app/immutable/entry/start.Clf2gFqL.js",
-  "appEntry": "_app/immutable/entry/app.CHbeNzPA.js",
+  "global": "__sveltekit_334318",
+  "start": "_app/immutable/entry/start.DYJ4rN3a.js",
+  "appEntry": "_app/immutable/entry/app.CQOa4zfW.js",
   "styles": [
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/assets/CredentialBackup.Cbt22YpI.css",
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/assets/0.DDjvwRj3.css"
+    "https://yissok.github.io/pi-it-uk-dist/releases/28e7a798d2bf17cfdf6762faf0c902e1989e2138-52534789407-1/_app/immutable/assets/0.C7ne07tY.css"
   ],
   "scripts": [],
   "preloads": [
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/entry/start.Clf2gFqL.js",
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/chunks/BYNVLS_B.js",
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/chunks/D-G27uzw.js",
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/chunks/-UyI9lYi.js",
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/entry/app.CHbeNzPA.js",
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/chunks/GIjfsZHf.js",
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/chunks/T9HBYYsV.js",
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/nodes/0.Bn7uhekI.js",
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/chunks/DTLvItvi.js",
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/chunks/CzoHA-Lr.js",
-    "https://yissok.github.io/pi-it-uk-dist/releases/0f046c7573c1d56007aa34b324d9fe7011795f0d-52488197408-1/_app/immutable/chunks/hbQRwFbE.js"
+    "https://yissok.github.io/pi-it-uk-dist/releases/28e7a798d2bf17cfdf6762faf0c902e1989e2138-52534789407-1/_app/immutable/entry/start.DYJ4rN3a.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/28e7a798d2bf17cfdf6762faf0c902e1989e2138-52534789407-1/_app/immutable/chunks/D59VLGHZ.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/28e7a798d2bf17cfdf6762faf0c902e1989e2138-52534789407-1/_app/immutable/chunks/BjwMAQjW.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/28e7a798d2bf17cfdf6762faf0c902e1989e2138-52534789407-1/_app/immutable/entry/app.CQOa4zfW.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/28e7a798d2bf17cfdf6762faf0c902e1989e2138-52534789407-1/_app/immutable/chunks/CgHvV6PF.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/28e7a798d2bf17cfdf6762faf0c902e1989e2138-52534789407-1/_app/immutable/chunks/BG-Pj10c.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/28e7a798d2bf17cfdf6762faf0c902e1989e2138-52534789407-1/_app/immutable/chunks/D2rAQ8U_.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/28e7a798d2bf17cfdf6762faf0c902e1989e2138-52534789407-1/_app/immutable/nodes/0.mISm1qpB.js",
+    "https://yissok.github.io/pi-it-uk-dist/releases/28e7a798d2bf17cfdf6762faf0c902e1989e2138-52534789407-1/_app/immutable/chunks/CPK-IdP_.js"
   ],
   "social": {
-    "title": "Pi It Uk",
-    "description": "An interactive website created with Project Factory."
+    "title": "Pi VPN",
+    "description": "Choose a home connection in Italy or the United Kingdom."
   },
-  "viewport": "width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover"
 }
